@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let odd = 0;    
+        let even = 0;
+        for(let i = 0; i < 5; i++) {
+            let n = +prompt("Nhập số nguyên bất kì:");
+            if(n % 2 === 0) {
+                even++;
+            } else {
+                odd++;
+            }
+        }
+        console.log(`Số chẵn: ${even}, Số lẻ: ${odd}`);
+    </script>
+</body>
+</html>
